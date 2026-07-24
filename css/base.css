@@ -61,19 +61,14 @@ ul{
 /* Chrome */
 
 ::-webkit-scrollbar{
-
     width:10px;
-
 }
 
 ::-webkit-scrollbar-track{
-
     background:#07111e;
-
 }
 
 ::-webkit-scrollbar-thumb{
-
     background:linear-gradient(
         to bottom,
         #00F5FF,
@@ -81,18 +76,13 @@ ul{
     );
 
     border-radius:50px;
-
 }
 
 ::-webkit-scrollbar-thumb:hover{
-
     background:#00F5FF;
-
 }
 
 ::selection{
-
     background:#00F5FF;
     color:#081120;
-
 }

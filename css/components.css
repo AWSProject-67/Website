@@ -40,3 +40,58 @@
     0 20px 40px rgba(0,245,255,.35);
 
 }
+.btn-secondary{
+    padding:14px 28px;
+    border-radius:999px;
+    border:1px solid rgba(255,255,255,.18);
+    background:rgba(255,255,255,.05);
+    backdrop-filter:blur(10px);
+    transition:.4s;
+}
+
+.btn-secondary:hover{
+    border-color:var(--clr-primary);
+    transform:translateY(-4px);
+}
+.hero-visual{
+
+    display:flex;
+
+    justify-content:center;
+
+}
+
+.hero-orb{
+    width:360px;
+    aspect-ratio:1;
+    border-radius:50%;
+    display:grid;
+    place-items:center;
+    border:1px solid rgba(255,255,255,.08);
+    background:radial-gradient(circle,
+        rgba(0,245,255,.15),
+        transparent 70%);
+}
+
+.orb-core{
+    width:180px;
+    height:180px;
+    border-radius:50%;
+    background:radial-gradient(circle,
+        var(--clr-primary),
+        transparent);
+
+    filter:blur(10px);
+}
+.hero-bg{
+    position:absolute;
+    inset:0;
+    background:
+    radial-gradient(circle at top right,
+    rgba(138,43,226,.25),
+    transparent 35%),
+
+    radial-gradient(circle at bottom left,
+    rgba(0,245,255,.18),
+    transparent 35%);
+}
