@@ -1,0 +1,13 @@
+@media (max-width:1000px){
+.nav-links{
+display:none;
+}
+
+.btn-primary{
+display:none;
+}
+
+.menu-toggle{
+display:flex;
+}
+}

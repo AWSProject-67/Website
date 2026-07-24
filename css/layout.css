@@ -1,0 +1,96 @@
+/* Header */
+
+.header{
+    position:fixed;
+    top:22px;
+    left:0;
+    width:100%;
+    z-index:999;
+}
+
+.navbar{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:2rem;
+    padding:16px 30px;
+    border-radius:999px;
+    background:rgba(255,255,255,.05);
+    backdrop-filter:blur(18px);
+    border:1px solid rgba(255,255,255,.08);
+    transition:.45s;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    font-weight:700;
+    font-size:1.15rem;
+}
+
+.logo strong{
+    color:var(--clr-primary);
+}
+
+.logo-dot{
+    width:13px;
+    height:13px;
+    border-radius:50%;
+    background:var(--clr-primary);
+    box-shadow:
+    0 0 10px var(--clr-primary),
+    0 0 25px var(--clr-primary);
+    animation:pulse 2s infinite;
+}
+
+.nav-links{
+    display:flex;
+    gap:2rem;
+}
+
+.nav-links a{
+    position:relative;
+    color:#dce6f5;
+    transition:.35s;
+    font-size:.96rem;
+}
+
+.nav-links a:hover{
+    color:white;
+}
+/* Underwear Animation */
+.nav-links a::after{
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:-8px;
+    width:0;
+    height:2px;
+    border-radius:10px;
+    background:var(--clr-primary);
+    transition:.4s;
+}
+
+.nav-links a:hover::after,
+.nav-links .active::after{
+    width:100%;
+}
+
+.nav-links .active{
+    color:var(--clr-primary);
+}
+/* Hamburgir */
+.menu-toggle{
+    display:none;
+    flex-direction:column;
+    gap:5px;
+    cursor:pointer;
+}
+
+.menu-toggle span{
+    width:24px;
+    height:2px;
+    background:white;
+    transition:.4s;
+}

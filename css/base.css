@@ -1,0 +1,98 @@
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    background:var(--clr-bg);
+    color:var(--clr-text);
+    font-family: var(--font-body);
+    overflow-x: hidden;
+    line-height: 1.7;
+    min-height: 100vh;
+}
+
+/* Typography */
+h1,h2,h3,h4{
+    font-family: var(--font-heading);
+    line-height: 1.15;
+    font-weight: 700;
+}
+
+h1{
+    font-size:var(--fs-display);
+}
+
+h2{
+    font-size:var(--fs-h2);
+}
+
+p{
+    color:var(--clr-text-muted);
+}
+
+img{
+    display:block;
+    width:100%;
+}
+
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+button{
+    border:none;
+    cursor:pointer;
+    font-family:inherit;
+}
+
+ul{
+    list-style:none;
+}
+
+/* Chrome */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#07111e;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:linear-gradient(
+        to bottom,
+        #00F5FF,
+        #8A2BE2
+    );
+
+    border-radius:50px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:#00F5FF;
+
+}
+
+::selection{
+
+    background:#00F5FF;
+    color:#081120;
+
+}
