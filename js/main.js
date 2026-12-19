@@ -12,3 +12,15 @@ window.addEventListener('scroll', () => {
         navbar.style.boxShadow = "none";
     }
 });
+
+const orb = document.querySelector(".hero-orb");
+
+document.addEventListener("mousemove",(e)=>{
+
+    const x=(e.clientX/window.innerWidth-.5)*30;
+    const y=(e.clientY/window.innerHeight-.5)*30;
+
+    orb.style.transform=
+    `translate(${x}px,${y}px)`;
+
+});

@@ -107,13 +107,13 @@
     display:grid;
     grid-template-columns:1fr 1fr;
     align-items:center;
-    gap:4rem;
+    gap:7rem;
     position:relative;
     z-index:5;
 }
 
 .hero-text{
-    max-width:650px;
+    max-width:680px;
 }
 
 .hero-tag{
@@ -128,16 +128,33 @@
 
 .hero h1{
     margin-bottom:25px;
+    max-width:650px;
+    line-height:1.05;
+    font-size:clamp(4rem,6vw,6rem);
+    letter-spacing:-3px;
+
 }
 
 .hero h1 span{
-    color:var(--clr-primary);
+    background:linear-gradient(
+        90deg,
+        #00F5FF,
+        #8A2BE2
+    );
+
+    -webkit-background-clip:text;
+    color:transparent;
+
 }
 
 .hero p{
-    font-size:1.1rem;
-    margin-bottom:40px;
-    max-width:550px;
+
+    font-size:1.18rem;
+
+    max-width:580px;
+
+    line-height:1.9;
+
 }
 
 .hero-buttons{

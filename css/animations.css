@@ -14,3 +14,143 @@
         opacity:1;
     }
 }
+
+@keyframes blobMove{
+
+    from{
+        transform:translate(0,0) scale(1);
+    }
+
+    to{
+        transform:translate(150px,80px) scale(1.2);
+    }
+
+}
+
+@keyframes gridMove{
+    from{
+        transform:translateY(0);
+    }
+
+    to{
+        transform:translateY(60px);
+    }
+}
+
+@keyframes pulseGlow{
+    0%,100%{
+        transform:scale(1);
+        opacity:.5;
+    }
+
+    50%{
+        transform:scale(1.15);
+        opacity:.9;
+    }
+}
+
+@keyframes floating{
+
+    0%,100%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-12px);
+
+    }
+
+}
+
+.hud-card{
+
+    animation:floating 5s ease-in-out infinite;
+
+}
+
+.right{
+
+    animation-delay:1s;
+
+}
+
+.bottom{
+
+    animation-delay:2s;
+
+}
+
+@keyframes rotateCW{
+
+from{transform:rotate(0deg);}
+to{transform:rotate(360deg);}
+
+}
+
+@keyframes rotateCCW{
+
+from{transform:rotate(360deg);}
+to{transform:rotate(0deg);}
+
+}
+
+@keyframes scan{
+
+0%{
+
+transform:translateY(-120px);
+
+opacity:0;
+
+}
+
+50%{
+
+opacity:1;
+
+}
+
+100%{
+
+transform:translateY(120px);
+
+opacity:0;
+
+}
+
+}
+
+@keyframes orbit1{
+
+from{
+
+transform:rotate(0deg) translateX(210px) rotate(0deg);
+
+}
+
+to{
+
+transform:rotate(360deg) translateX(210px) rotate(-360deg);
+
+}
+
+}
+
+@keyframes orbit2{
+
+from{
+
+transform:rotate(360deg) translateX(170px);
+
+}
+
+to{
+
+transform:rotate(0deg) translateX(170px);
+
+}
+
+}

@@ -1,63 +1,44 @@
-:root {
-    /* Colours */
-    --clr-bg: #081120;
-    --clr-bg-light: #0f1c34;
-    --clr-surface: rgba(255, 255, 255, 0.06);
-    --clr-surface-hover: rgba(255, 255, 255, 0.9);
+:root{
 
-    --clr-primary: #00F5FF;
-    --clr-secondary: #8A2BE2;
-    --clr-accent: #00FF88;
+    /* Colors */
 
-    --clr-text: #FFFFFF;
-    --clr-text-muted: #A8B3C7;
+    --clr-bg:#081120;
+    --clr-bg-light:#0d1830;
 
-    --glass-bg: rgba(255,255,255,.06);
-    --glass-border: rgba(255,255,255,.15);
+    --clr-primary:#00F5FF;
+    --clr-secondary:#8A2BE2;
 
-    /* Typography */
-    --font-heading: "Space Grotesk", sans-serif;
-    --font-body: "Inter", sans-serif;
-    --font-display: "Orbitron", sans-serif;
+    --clr-white:#ffffff;
+    --clr-text:#d6dfef;
+    --clr-muted:#9eb2c8;
 
-    --fs-display: clamp(3.8rem, 7vw, 6.5rem);
-    --fs-h1: clamp(2.8rem, 5vw, 4.5rem);
-    --fs-h2: clamp(2.2rem, 4vw, 3.2rem);
-    --fs-h3: 1.6rem;
-    --fs-body-lg: 1.15rem;
-    --fs-body: 1rem;
-    --fs-small: .9rem;
+    --clr-card:rgba(255,255,255,.05);
+    --clr-border:rgba(255,255,255,.08);
 
-    /* Spacing */
-    --space-xs: .5rem;
-    --space-sm: 1rem;
-    --space-md: 2rem;
-    --space-lg: 4rem;
-    --space-xl: 6rem;
-    --space-2xl: 8rem;
-    --space-3xl: 10rem;
+    /* Container */
+
+    --container:1400px;
 
     /* Radius */
-    --radius-sm: 10px;
-    --radius-md: 18px;
-    --radius-lg: 28px;
-    --radius-pill: 999px;
 
-    /* Shadows */
-    --shadow-neon:
-        0 0 15px rgba(0,245,255,.25),
-        0 0 40px rgba(0,245,255,.15);
+    --radius-sm:12px;
+    --radius-md:20px;
+    --radius-lg:30px;
+    --radius-pill:999px;
 
-    --shadow-card:
-        0 20px 60px rgba(0,0,0,.35);
+    /* Typography */
 
-    /* Transitions */
-    --transition-fast: .25s ease;
-    --transition-normal: .45s ease;
-    --transition-slow: .8s ease;
+    --font-heading:"Space Grotesk",sans-serif;
+    --font-body:"Inter",sans-serif;
+    --font-tech:"Orbitron",sans-serif;
 
-    /* Max Width */
-    --container: 1300px;
+    --fs-display:clamp(3rem,5vw,5.6rem);
+    --fs-h2:clamp(2rem,3vw,3.5rem);
+    --fs-h3:1.5rem;
+    --fs-body:1rem;
 
+    /* Transition */
+
+    --transition:.4s cubic-bezier(.22,.61,.36,1);
 
 }
